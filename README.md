@@ -55,10 +55,10 @@ la publicación.
 ```
 ╭─ elimorals · noviembre 2026 ─────────────────────────────────────╮
 │                                                                  │
-│   4 486 contribuciones   3388 commits · 1061 pull requests       │
+│   4 772 contribuciones   3560 commits · 1174 pull requests       │
 │        37 repositorios   16 públicos · 21 privados               │
 │     121.5 MB de código   HTML + Python, sobre todo               │
-│      5 800 repos con ★   curados desde julio de 2020             │
+│      5 802 repos con ★   curados desde julio de 2020             │
 │                                                                  │
 ├─ lo que construyo · 121.5 MB en 37 repos ────────────────────────┤
 │                                                                  │
@@ -69,19 +69,19 @@ la publicación.
 │  PLpgSQL      █                                          1.0%    │
 │  Jupyter                                                 0.6%    │
 │                                                                  │
-├─ lo que sigo · 5 800 repos con estrella ─────────────────────────┤
+├─ lo que sigo · 5 802 repos con estrella ─────────────────────────┤
 │                                                                  │
-│  Python       ███████████████████                       32.6%    │
+│  Python       ███████████████████                       32.5%    │
 │  TypeScript   ███████████                               17.9%    │
 │  JavaScript   ████                                       6.2%    │
-│  Go           ███                                        5.1%    │
-│  Rust         ███                                        4.8%    │
+│  Go           ███                                        5.2%    │
+│  Rust         ███                                        4.9%    │
 │  C++          ██                                         3.8%    │
 │                                                                  │
-│  ai 447 · llm 420 · ai-agents 286 · mcp 260 · claude-code 253    │
-│  machine-learning 226 · react 217 · android 169                  │
-│  deep-learning 163 · claude 163 · self-hosted 162 · cli 157      │
-│  docker 135 · openai 128 · macos 127 · developer-tools 124       │
+│  ai 448 · llm 424 · ai-agents 291 · mcp 263 · claude-code 257    │
+│  machine-learning 225 · react 218 · android 169                  │
+│  self-hosted 164 · deep-learning 164 · claude 163 · cli 158      │
+│  docker 137 · macos 128 · openai 127 · developer-tools 124       │
 │                                                                  │
 ╰──────────────────────────────────────────────────────────────────╯
 ```
