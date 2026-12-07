@@ -53,35 +53,35 @@ la publicación.
 
 <!-- stats:start -->
 ```
-╭─ elimorals · noviembre 2026 ─────────────────────────────────────╮
+╭─ elimorals · diciembre 2026 ─────────────────────────────────────╮
 │                                                                  │
-│   5 169 contribuciones   3832 commits · 1298 pull requests       │
-│        37 repositorios   16 públicos · 21 privados               │
-│     121.5 MB de código   HTML + Python, sobre todo               │
-│      5 839 repos con ★   curados desde julio de 2020             │
+│   5 543 contribuciones   4118 commits · 1379 pull requests       │
+│        44 repositorios   16 públicos · 28 privados               │
+│     123.1 MB de código   HTML + Python, sobre todo               │
+│      5 884 repos con ★   curados desde julio de 2020             │
 │                                                                  │
-├─ lo que construyo · 121.5 MB en 37 repos ────────────────────────┤
+├─ lo que construyo · 123.1 MB en 44 repos ────────────────────────┤
 │                                                                  │
-│  HTML         ████████████████████████████████████████  67.0%    │
-│  Python       █████████                                 14.7%    │
-│  TypeScript   ███████                                   11.0%    │
-│  JavaScript   ██                                         4.1%    │
-│  PLpgSQL      █                                          1.0%    │
+│  HTML         ████████████████████████████████████████  66.2%    │
+│  Python       █████████                                 14.6%    │
+│  TypeScript   ███████                                   11.9%    │
+│  JavaScript   ██                                         4.0%    │
+│  PLpgSQL      █                                          1.1%    │
 │  Jupyter                                                 0.6%    │
 │                                                                  │
-├─ lo que sigo · 5 839 repos con estrella ─────────────────────────┤
+├─ lo que sigo · 5 884 repos con estrella ─────────────────────────┤
 │                                                                  │
-│  Python       ███████████████████                       32.4%    │
+│  Python       ████████████████████                      32.3%    │
 │  TypeScript   ███████████                               17.9%    │
-│  JavaScript   ████                                       6.3%    │
+│  JavaScript   ████                                       6.4%    │
 │  Go           ███                                        5.2%    │
-│  Rust         ███                                        4.8%    │
-│  C++          ██                                         3.9%    │
+│  Rust         ███                                        4.9%    │
+│  C++          ██                                         3.8%    │
 │                                                                  │
-│  ai 451 · llm 424 · ai-agents 297 · mcp 268 · claude-code 264    │
-│  machine-learning 227 · react 218 · android 171                  │
-│  self-hosted 166 · deep-learning 164 · claude 163 · cli 159      │
-│  docker 137 · macos 131 · openai 128 · codex 127                 │
+│  ai 450 · llm 430 · ai-agents 306 · mcp 274 · claude-code 270    │
+│  machine-learning 227 · react 223 · android 173                  │
+│  self-hosted 171 · deep-learning 164 · claude 164 · cli 160      │
+│  docker 138 · codex 131 · macos 131 · developer-tools 128        │
 │                                                                  │
 ╰──────────────────────────────────────────────────────────────────╯
 ```
